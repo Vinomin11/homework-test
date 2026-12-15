@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.idea/
+.vscode/
+*.iml
+
+dist/
+build/
+*.egg-info/
+
+*.png
+*.jar
+*.zip
+*.exe
